@@ -569,62 +569,10 @@
     };
 
     /**
-     * Tareas precargadas del usuario distribuidas lógicamente en Q1, Q2, Q3 y Q4
+     * Retorna un arreglo vacío para iniciar sin tareas precargadas
      */
     function getDefaultTasks() {
-      return [
-        {
-          id: 'task-excel-maint',
-          quadrant: 'Q1',
-          title: 'Mantenimiento a libros de excel (renovacion, seguimiento renovacion, buscador dinamico)',
-          timeEstimate: '~35 min',
-          notes: 'Seguir siempre el orden origen → seguimiento → consulta para proteger los vínculos.',
-          completed: false,
-          checklist: [
-            { id: 'step-1', text: 'Respaldar los tres libros antes de editar (AAAA-MM-DD)', done: false },
-            { id: 'step-2', text: 'Depurar y normalizar el libro base (Renovación)', done: false },
-            { id: 'step-3', text: 'Actualizar vínculos y fórmulas en Seguimiento Renovación', done: false },
-            { id: 'step-4', text: 'Validar rangos y filtros en Buscador Dinámico', done: false },
-            { id: 'step-5', text: 'Ejecutar auditoría de errores y guardar en orden', done: false }
-          ]
-        },
-        {
-          id: 'task-rezagos-reg',
-          quadrant: 'Q2',
-          title: 'Terminar registro de rezagos',
-          timeEstimate: '~25 min',
-          notes: 'Desbloquea el cierre administrativo y el traslado físico a TI Búnker.',
-          completed: false,
-          checklist: []
-        },
-        {
-          id: 'task-ti-bunker',
-          quadrant: 'Q2',
-          title: 'Llevar rezagos a TI bunquer y unificarlos por modelo y caja',
-          timeEstimate: '~20 min',
-          notes: 'Logística física al cierre de jornada una vez completado el registro.',
-          completed: false,
-          checklist: []
-        },
-        {
-          id: 'task-asana-sp',
-          quadrant: 'Q3',
-          title: 'subir scaner a asana y sharepoint',
-          timeEstimate: '~15 min',
-          notes: 'Agrupar en un solo bloque de carga.',
-          completed: false,
-          checklist: []
-        },
-        {
-          id: 'task-whatsapp-scan',
-          quadrant: 'Q4',
-          title: 'descargar scanes de whats app',
-          timeEstimate: '~5-10 min',
-          notes: 'Descargar archivos a carpeta local para habilitar la carga.',
-          completed: false,
-          checklist: []
-        }
-      ];
+      return [];
     }
 
     /**
